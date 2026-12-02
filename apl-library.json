@@ -1,0 +1,18 @@
+{
+  "name": "ultralytics",
+  "version": "1.0.0",
+  "title": "مكتبة ultralytics للغة APL",
+  "description": "كشف الأجسام YOLO. كلمات عربية للغة APL تلف حزمة ultralytics.",
+  "entry": "ultralytics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ultralytics"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ultralytics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ultralytics"
+}
