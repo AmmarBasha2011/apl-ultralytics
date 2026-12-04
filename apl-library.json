@@ -1,6 +1,6 @@
 {
   "name": "ultralytics",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة ultralytics للغة APL",
   "description": "كشف الأجسام YOLO. كلمات عربية للغة APL تلف حزمة ultralytics.",
   "entry": "ultralytics_funcs.py",
